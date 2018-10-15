@@ -1,0 +1,1 @@
+Willkommen auf der Hilfe-Seite von Edtr.io!
